@@ -1,0 +1,324 @@
+# Relaciones comerciales extraídas de titulares (RF-31), DEMOSTRACIÓN: extracción hecha por un LLM (Claude) leyendo
+# cada titular candidato el 24-11-2026. En el sistema la hace el LLM del proceso programado y el Administrador las aprueba (CU_32).
+# Formato: noticia_id|A|B|tipo|detalle
+#   proveedor:   A es proveedor de B (A le vende o presta un servicio a B; B es cliente de A)
+#   competidor:  A y B compiten en el negocio del detalle
+#   controlador: A controla a B (B es filial de A)
+# A y B son símbolos del catálogo o nombres de empresas fuera de él.
+noticia_id|A|B|tipo|detalle
+8455|CCU|CONCHATORO|competidor|cervezas (licencia de Miller)
+8426|CHILE|BCI|competidor|compra de Transbank
+8426|BancoEstado|CHILE|competidor|compra de Transbank
+8426|BancoEstado|BCI|competidor|compra de Transbank
+8419|MALLPLAZA|PARAUCO|competidor|centros comerciales en Colombia
+8419|MALLPLAZA|CENCOMALLS|competidor|centros comerciales en Colombia
+8419|PARAUCO|CENCOMALLS|competidor|centros comerciales en Colombia
+8203|MALLPLAZA|PARAUCO|competidor|centros comerciales
+8203|Plaza Central|PARAUCO|competidor|centros comerciales
+8203|Plaza Central|MALLPLAZA|competidor|centros comerciales
+8209|Amazon Web Services (AWS)|CENCOSUD|proveedor|servicios de nube
+8209|Amazon Web Services (AWS)|RIPLEY|proveedor|servicios de nube
+8209|Amazon Web Services (AWS)|ITAUCL|proveedor|servicios de nube
+8181|CENCOSUD|SMU|competidor|supermercados
+8181|FALABELLA|SMU|competidor|supermercados (Tottus)
+8181|FALABELLA|CENCOSUD|competidor|supermercados (Tottus)
+8181|Walmart Chile|CENCOSUD|competidor|supermercados
+8181|Walmart Chile|SMU|competidor|supermercados
+8181|Walmart Chile|FALABELLA|competidor|supermercados (Tottus)
+8137|CENCOSUD|SMU|competidor|supermercados
+8137|FALABELLA|SMU|competidor|supermercados (Tottus)
+8137|Walmart Chile|CENCOSUD|competidor|supermercados
+8137|Walmart Chile|SMU|competidor|supermercados
+7877|MALLPLAZA|FALABELLA|proveedor|espacio comercial (alianza para tiendas en sus centros comerciales)
+7888|MALLPLAZA|PARAUCO|competidor|centros comerciales en Colombia
+7847|CHILE|BSANTANDER|competidor|banca
+7847|CHILE|BCI|competidor|banca
+7847|BSANTANDER|BCI|competidor|banca
+7824|MALLPLAZA|FALABELLA|proveedor|espacio comercial (tienda en Mallplaza Oeste)
+7622|CENCOSUD|FALABELLA|competidor|programas de fidelización
+7564|CENCOSUD|FALABELLA|competidor|programas de fidelización
+7319|FALABELLA|MALLPLAZA|controlador|filial
+7404|FALABELLA|MALLPLAZA|controlador|filial ("su matriz Falabella")
+7275|MALLPLAZA|FALABELLA|proveedor|espacio comercial (outlet en Premium Outlets de Mallplaza, Perú)
+7078|MALLPLAZA|FALABELLA|proveedor|operador de centros comerciales de Falabella
+7107|PARAUCO|FALABELLA|proveedor|espacio comercial (tienda en Parque Arauco)
+7015|FALABELLA|MALLPLAZA|controlador|filial
+6965|FALABELLA|MALLPLAZA|controlador|filial
+6970|FALABELLA|MALLPLAZA|controlador|filial (traspaso del control de seis activos)
+6929|FALABELLA|MALLPLAZA|controlador|filial (traspaso del control de seis activos)
+7031|PARAUCO|RIPLEY|proveedor|espacio comercial (tienda en Parque Arauco)
+6541|PARAUCO|RIPLEY|proveedor|espacio comercial (tienda en Parque Arauco Kennedy)
+6515|PARAUCO|RIPLEY|proveedor|espacio comercial (tienda en Parque Arauco)
+6520|PARAUCO|RIPLEY|proveedor|espacio comercial (tienda en Parque Arauco)
+6566|PARAUCO|RIPLEY|proveedor|espacio comercial (tienda en Mall Parque Arauco)
+6566|Kosme|RIPLEY|proveedor|marcas de belleza coreana
+6500|PARAUCO|RIPLEY|proveedor|espacio comercial (ampliación de Mall Curicó)
+6907|CENCOSUD|FALABELLA|competidor|farmacia y dermocosmética en línea
+6907|Mercado Libre|CENCOSUD|competidor|farmacia y dermocosmética en línea
+6907|Mercado Libre|FALABELLA|competidor|farmacia y dermocosmética en línea
+6883|CENCOSUD|FALABELLA|competidor|farmacia y dermocosmética en línea
+6883|Mercado Libre|CENCOSUD|competidor|farmacia y dermocosmética en línea
+6883|Mercado Libre|FALABELLA|competidor|farmacia y dermocosmética en línea
+6878|BCI|ITAUCL|competidor|banca (sucursales en Zofri)
+6878|BCI|BSANTANDER|competidor|banca (sucursales en Zofri)
+6816|SMU|Ahorra Food Depot|controlador|adquisición de la cadena de hard discount
+6690|QUINENCO|VAPORES|controlador|filial (consolida la pérdida de CSAV)
+6233|MALLPLAZA|FALABELLA|proveedor|espacio comercial (tiendas en Mallplaza Cali)
+6227|MALLPLAZA|FALABELLA|proveedor|espacio comercial (tiendas en Mallplaza Cali)
+6093|CCU|ANDINA-B|competidor|bebidas
+6093|Embonor|CCU|competidor|bebidas
+6039|CENCOSUD|FALABELLA|competidor|retail (logística y bodegas)
+6039|Walmart Chile|CENCOSUD|competidor|retail (logística y bodegas)
+6039|Walmart Chile|FALABELLA|competidor|retail (logística y bodegas)
+5994|SALFACORP|MALLPLAZA|proveedor|socio constructor de proyecto residencial en La Florida
+5967|SALFACORP|MALLPLAZA|proveedor|socio constructor de proyecto residencial en La Florida
+5886|ECL|ENELCHILE|competidor|generación eléctrica
+5865|CENCOSUD|PARAUCO|competidor|centros comerciales en Colombia
+5865|Grupo Éxito|CENCOSUD|competidor|centros comerciales en Colombia
+5865|Grupo Éxito|PARAUCO|competidor|centros comerciales en Colombia
+5686|MALLPLAZA|PARAUCO|competidor|centros comerciales y vivienda en renta
+5656|PAMPA|SQM-B|controlador|sociedad cascada en la cadena de control de SQM
+5426|PAMPA|SQM-B|controlador|sociedad cascada en la cadena de control de SQM
+5214|PAMPA|SQM-B|controlador|sociedad cascada en la cadena de control de SQM
+5390|BCI|BSANTANDER|competidor|administración de carteras de inversión (licitación)
+5363|CHILE|FALABELLA|competidor|pagos con tarjeta (Banco Falabella)
+5363|BancoEstado|CHILE|competidor|pagos con tarjeta
+5303|FALABELLA|CENCOSUD|competidor|retail
+5303|FALABELLA|RIPLEY|competidor|retail
+5303|CENCOSUD|RIPLEY|competidor|retail
+5303|CENCOSUD|SMU|competidor|supermercados
+5170|COLBUN|ECL|competidor|licitaciones eléctricas
+5170|COLBUN|ENELCHILE|competidor|licitaciones eléctricas
+5170|ECL|ENELCHILE|competidor|licitaciones eléctricas
+5025|FALABELLA|RIPLEY|competidor|retail
+5025|FALABELLA|CENCOSUD|competidor|retail
+5025|CENCOSUD|RIPLEY|competidor|retail
+4979|CHILE|BSANTANDER|competidor|banca
+4979|CHILE|BCI|competidor|banca
+4890|COLBUN|PARAUCO|proveedor|energía renovable para sus centros comerciales
+4810|COLBUN|PARAUCO|proveedor|energía renovable para 21 centros comerciales
+4772|FALABELLA|RIPLEY|competidor|retail
+4663|MALLPLAZA|PARAUCO|competidor|centros comerciales
+4663|MALLPLAZA|CENCOMALLS|competidor|centros comerciales
+4663|PARAUCO|CENCOMALLS|competidor|centros comerciales
+4660|FALABELLA|MALLPLAZA|controlador|filial
+4368|FALABELLA|RIPLEY|competidor|retail financiero
+4282|LTM|ENTEL|proveedor|millas LATAM Pass para clientes de Entel
+4283|LTM|ENTEL|proveedor|millas LATAM Pass para clientes de Entel
+4288|LTM|ENTEL|proveedor|millas LATAM Pass para clientes de Entel
+4261|LTM|ENTEL|proveedor|millas LATAM Pass para clientes de Entel
+4175|PAMPA|SQM-B|controlador|sociedad cascada en la cadena de control de SQM
+4149|PAMPA|SQM-B|controlador|sociedad cascada en la cadena de control de SQM
+4156|PAMPA|SQM-B|controlador|sociedad cascada en la cadena de control de SQM
+4160|LTM|BSANTANDER|proveedor|millas LATAM Pass para clientes del banco
+3739|MALLPLAZA|RIPLEY|proveedor|espacio comercial (tienda en Mallplaza Los Domínicos, cerrada)
+3700|MALLPLAZA|RIPLEY|proveedor|espacio comercial (tienda en Mallplaza Los Domínicos, cerrada)
+3701|MALLPLAZA|RIPLEY|proveedor|espacio comercial (tienda en Mallplaza Los Domínicos, cerrada)
+3671|PAMPA|SQM-B|controlador|sociedad cascada en la cadena de control de SQM
+3483|CHILE|BSANTANDER|competidor|banca
+3483|CHILE|BCI|competidor|banca
+3483|BSANTANDER|BCI|competidor|banca
+3485|CHILE|BSANTANDER|competidor|banca
+3485|CHILE|BCI|competidor|banca
+3485|BSANTANDER|BCI|competidor|banca
+3284|MALLPLAZA|CENCOSUD|proveedor|espacio comercial (supermercado Santa Isabel en Mallplaza Vespucio)
+3277|MALLPLAZA|CENCOSUD|proveedor|espacio comercial (supermercado Santa Isabel en Mallplaza Vespucio)
+3250|MALLPLAZA|CENCOSUD|proveedor|espacio comercial (supermercado Santa Isabel en Mallplaza Vespucio)
+3203|LTM|BSANTANDER|proveedor|millas LATAM Pass para clientes del banco
+3187|LTM|BSANTANDER|proveedor|millas LATAM Pass para clientes del banco
+3172|COLBUN|AGUAS-A|proveedor|energía renovable
+2980|MALLPLAZA|RIPLEY|proveedor|espacio comercial (tienda en Mall Plaza del Trébol)
+2667|PARAUCO|RIPLEY|proveedor|espacio comercial (Toys "R" Us en Parque Arauco Kennedy y Marina Arauco)
+2667|Toys "R" Us|RIPLEY|proveedor|licencia de la cadena de jugueterías
+2490|CMPC|COPEC|competidor|celulosa (Arauco)
+2454|CENCOSUD|SMU|competidor|supermercados (Unimarc)
+2454|Walmart Chile|CENCOSUD|competidor|supermercados
+2128|PARAUCO|FALABELLA|proveedor|espacio comercial (tienda en Parque Arauco)
+2128|Ropero Paula|FALABELLA|proveedor|colecciones de marca propia en tienda
+2112|FALABELLA|RIPLEY|competidor|retail financiero
+2112|FALABELLA|CENCOSUD|competidor|retail financiero
+2089|FALABELLA|RIPLEY|competidor|retail financiero
+2089|FALABELLA|CENCOSUD|competidor|retail financiero
+2088|Dyson|FALABELLA|proveedor|espacio exclusivo de la marca en tienda
+2088|PARAUCO|FALABELLA|proveedor|espacio comercial (tienda en Parque Arauco)
+1910|Calzedonia|FALABELLA|proveedor|liquidación de productos en tienda
+1910|PARAUCO|Calzedonia|proveedor|espacio comercial (tienda cerrada)
+1823|LTM|BSANTANDER|proveedor|millas LATAM Pass (alianza renovada por cinco años)
+1824|LTM|BSANTANDER|proveedor|millas LATAM Pass (alianza renovada por cinco años)
+1826|LTM|BSANTANDER|proveedor|millas LATAM Pass (alianza renovada por cinco años)
+1422|LTM|BSANTANDER|proveedor|millas LATAM Pass (contrato del programa de pasajero frecuente)
+1723|MALLPLAZA|PARAUCO|competidor|centros comerciales
+1723|MALLPLAZA|CENCOMALLS|competidor|centros comerciales
+1723|PARAUCO|CENCOMALLS|competidor|centros comerciales
+1676|FALABELLA|RIPLEY|competidor|banca en Perú
+1369|LTM|Aramco|proveedor|millas LATAM Pass por cargar combustible
+1370|LTM|Aramco|proveedor|millas LATAM Pass por cargar combustible
+1371|LTM|Aramco|proveedor|millas LATAM Pass por cargar combustible
+1370|Aramco|COPEC|competidor|estaciones de servicio
+1369|Aramco|COPEC|competidor|estaciones de servicio
+1502|MALLPLAZA|PARAUCO|competidor|centros comerciales
+1224|PAMPA|SQM-B|controlador|sociedad cascada en la cadena de control de SQM
+1227|PAMPA|SQM-B|controlador|sociedad cascada en la cadena de control de SQM
+1210|COPEC|PARAUCO|proveedor|puntos de carga para autos eléctricos
+1210|ENELCHILE|PARAUCO|proveedor|puntos de carga para autos eléctricos (Enel X)
+1011|CENCOSUD|SMU|competidor|supermercados (Unimarc)
+1011|Walmart Chile|CENCOSUD|competidor|supermercados (Líder)
+901|CENCOSUD|SMU|competidor|supermercados
+901|FALABELLA|SMU|competidor|supermercados (Tottus)
+901|FALABELLA|CENCOSUD|competidor|supermercados (Tottus)
+837|FALABELLA|RIPLEY|competidor|tiendas por departamento
+837|CENCOSUD|FALABELLA|competidor|tiendas por departamento (Paris)
+837|CENCOSUD|RIPLEY|competidor|tiendas por departamento (Paris)
+793|FALABELLA|RIPLEY|competidor|tiendas por departamento
+793|CENCOSUD|FALABELLA|competidor|tiendas por departamento (Paris)
+793|CENCOSUD|RIPLEY|competidor|tiendas por departamento (Paris)
+814|IKEA|FALABELLA|proveedor|franquicia de IKEA
+714|COPEC|Juan Valdez Chile|controlador|compra del 70 % de la franquicia a Falabella
+700|COPEC|Juan Valdez Chile|controlador|compra del 70 % de la franquicia a Falabella
+704|COPEC|Juan Valdez Chile|controlador|compra del 70 % de la franquicia a Falabella
+8549|Kodak (Mr. Click)|FALABELLA|proveedor|productos Kodak en tienda
+8444|Kodak (Mr. Click)|FALABELLA|proveedor|productos Kodak en tienda
+8405|Stem|COPEC|proveedor|almacenamiento y gestión inteligente de energía
+8236|LTM|Estado de Chile|proveedor|venta de pasajes aéreos
+7998|Agunsa|CMPC|proveedor|operador logístico nacional
+7741|COPEC|Grupo Cintac|proveedor|energía 100 % renovable (Copec EMOAC)
+7523|COPEC|Unifrutti|proveedor|energía 100 % renovable (Copec EMOAC)
+7504|JP Morgan Natural Capital|CMPC|proveedor|madera (pacto de compra tras la venta de 60 mil hectáreas)
+7465|Mayorga|FALABELLA|proveedor|colección de marca
+7266|Embraer|LTM|proveedor|aviones
+7166|McKinsey & Company|LTM|proveedor|consultoría
+6641|Blik|FALABELLA|proveedor|parlantes exclusivos
+6630|COPEC|Colún|proveedor|energía solar en techumbre industrial (Copec Flux)
+6414|IKEA|FALABELLA|proveedor|productos IKEA en Falabella
+6312|IKEA|FALABELLA|proveedor|productos IKEA en Falabella.com
+6223|IKEA|FALABELLA|proveedor|productos IKEA en Falabella.com
+6230|Transap|CMPC|proveedor|transporte ferroviario de materias primas
+4467|Fepasa|CMPC|proveedor|transporte ferroviario de carga
+4245|Fepasa|CMPC|proveedor|transporte ferroviario de carga
+5423|Shell (Enex)|COPEC|competidor|estaciones de servicio
+5256|Paccari|LTM|proveedor|chocolates a bordo
+5238|Paccari|LTM|proveedor|chocolates a bordo
+4982|HyperX|FALABELLA|proveedor|notebooks gamer exclusivos
+4813|COPEC|Juan Valdez Chile|controlador|socio mayoritario de la franquicia
+4699|Sonnedix|COPEC|proveedor|contratos de energía desde batería (Copec EMOAC)
+4691|Delta Air Lines|LTM|proveedor|mantenimiento aeronáutico (LATAM Brasil)
+4541|Globant|CMPC|proveedor|trazabilidad de la cadena de suministro con IA
+4542|LTM|Honda Autos Colombia|proveedor|millas LATAM Pass por compra de vehículos
+4479|AntarChile|COPEC|controlador|matriz de Empresas Copec
+4230|CDB Aviation|LTM|proveedor|arriendo de cinco Airbus A321neo
+4148|COPEC|Juan Valdez Chile|controlador|socio mayoritario de la franquicia
+4125|COPEC|Juan Valdez Chile|controlador|socio mayoritario de la franquicia
+4127|COPEC|Juan Valdez Chile|controlador|socio mayoritario de la franquicia
+4105|COPEC|Juan Valdez Chile|controlador|compra de la franquicia
+4108|COPEC|Juan Valdez Chile|controlador|compra de la franquicia
+4110|COPEC|Juan Valdez Chile|controlador|compra de la franquicia
+3564|COPEC|Mowi Chile|proveedor|suministro eléctrico 100 % renovable (Copec EMOAC)
+3299|Verano Energy|COPEC|proveedor|energía solar con almacenamiento (PPA con Copec EMOAC)
+8292|Oracle|ENTEL|proveedor|tecnología (estrategia digital)
+7792|Red Hat|ENTEL|proveedor|software para nube soberana (Entel Digital)
+7562|Starlink|ENTEL|proveedor|conectividad satelital directa al celular
+7568|Starlink|ENTEL|proveedor|conectividad satelital directa al celular
+7440|Starlink|ENTEL|proveedor|conectividad satelital directa al celular
+5820|Starlink|ENTEL|proveedor|conectividad satelital directa al celular
+3228|Starlink|ENTEL|proveedor|conectividad satelital directa al celular
+2989|Starlink|ENTEL|proveedor|conectividad satelital directa al celular
+2975|Starlink|ENTEL|proveedor|conectividad satelital directa al celular
+6320|Millicom (Movistar Chile)|ENTEL|competidor|telefonía móvil y 5G
+3846|Millicom (Movistar Chile)|ENTEL|competidor|telefonía móvil (compra de Telefónica Chile)
+5020|Claro|ENTEL|competidor|telefonía móvil
+5023|Claro|ENTEL|competidor|telefonía móvil
+5016|Claro|ENTEL|competidor|telefonía móvil
+4097|Claro|ENTEL|competidor|telefonía móvil (portabilidad)
+4910|Claro|ENTEL|competidor|telefonía móvil en Perú
+4910|Bitel|ENTEL|competidor|telefonía móvil en Perú
+3300|Bitel|ENTEL|competidor|telefonía móvil en Perú
+3486|WOM|ENTEL|competidor|telefonía móvil (portabilidad)
+8194|CENCOSUD|St. Marche|controlador|compra de la cadena de supermercados premium (Brasil)
+5517|CENCOSUD|St. Marche|controlador|compra de la cadena de supermercados premium (Brasil)
+5500|CENCOSUD|St. Marche|controlador|compra de la cadena de supermercados premium (Brasil)
+5482|CENCOSUD|St. Marche|controlador|compra de la cadena de supermercados premium (Brasil)
+5483|CENCOSUD|St. Marche|controlador|compra de la cadena de supermercados premium (Brasil)
+5485|CENCOSUD|St. Marche|controlador|compra de la cadena de supermercados premium (Brasil)
+5645|CENCOSUD|Makro Colombia|controlador|compra de la cadena mayorista
+5533|CENCOSUD|Makro Colombia|controlador|compra de la cadena mayorista
+5519|CENCOSUD|Makro Colombia|controlador|compra de la cadena mayorista
+5522|CENCOSUD|Makro Colombia|controlador|compra de la cadena mayorista
+5512|CENCOSUD|Makro Colombia|controlador|compra de la cadena mayorista
+5518|CENCOSUD|Makro Colombia|controlador|compra de la cadena mayorista
+5400|AES Andes|CENCOSUD|proveedor|energía renovable para el retail
+4655|LifeMiles|CENCOSUD|proveedor|millas LifeMiles en Jumbo, Metro y Easy
+4491|CENCOSUD|Plaza Central|controlador|51 % del centro comercial (Bogotá)
+4428|CENCOSUD|Plaza Central|controlador|control del centro comercial (Bogotá)
+4414|CENCOSUD|Plaza Central|controlador|control del centro comercial (Bogotá)
+4390|CENCOSUD|Plaza Central|controlador|participación mayoritaria (Bogotá)
+4048|Scotiabank|CENCOSUD|proveedor|servicios financieros (alianza de la tarjeta Cencosud)
+3960|CENCOSUD|The Fresh Market|controlador|cadena de supermercados en Estados Unidos
+5301|PAMPA|SQM-B|controlador|sociedad cascada en la cadena de control de SQM
+5119|PAMPA|SQM-B|controlador|sociedad cascada en la cadena de control de SQM
+4835|PAMPA|SQM-B|controlador|sociedad cascada en la cadena de control de SQM
+4578|MALLPLAZA|Kia|proveedor|espacio comercial (vitrina en Mallplaza Bogotá)
+3903|MALLPLAZA|Belsport|proveedor|espacio comercial (flagship en Mallplaza Vespucio)
+7588|PARAUCO|Blue Express (Copec)|proveedor|espacio para 27 lockers inteligentes
+4923|PARAUCO|Tere Gott|proveedor|espacio comercial (primera tienda)
+3525|PARAUCO|Under Armour|proveedor|espacio comercial (tienda inmersiva)
+3282|PARAUCO|Nespresso|proveedor|espacio comercial (boutique)
+3232|PARAUCO|Nespresso|proveedor|espacio comercial (boutique)
+3085|PARAUCO|Coquinaria|proveedor|espacio comercial (tienda)
+3083|PARAUCO|Vélez|proveedor|espacio comercial (tienda)
+7388|Codelco|SQM-B|alianza|litio en el Salar de Atacama (NovaAndino Litio)
+3712|Codelco|SQM-B|alianza|litio en el Salar de Atacama (NovaAndino Litio)
+3713|Codelco|SQM-B|alianza|litio en el Salar de Atacama (NovaAndino Litio)
+3354|Codelco|SQM-B|alianza|litio en el Salar de Atacama (NovaAndino Litio)
+4009|Codelco|SQM-B|alianza|litio en el Salar de Atacama (NovaAndino Litio)
+3673|Ivanhoe Electric|SQM-B|alianza|exploración de cobre en propiedades de SQM
+3663|Ivanhoe Electric|SQM-B|alianza|exploración de cobre en propiedades de SQM
+8464|Delta Air Lines|LTM|alianza|joint venture Norteamérica–Sudamérica
+7050|Delta Air Lines|LTM|alianza|joint venture Norteamérica–Sudamérica
+3569|Iberia|LTM|alianza|programas de pasajero frecuente
+7294|Turkish Airlines|LTM|alianza|código compartido (LATAM Colombia)
+7026|Qatar Airways|LTM|alianza|código compartido (LATAM Colombia)
+3684|Lufthansa|LTM|alianza|código compartido (LATAM Colombia)
+3426|Sky Airline|COPEC|alianza|programas de fidelización
+3020|América Móvil (Claro)|ENTEL|alianza|oferta conjunta por Telefónica Chile (terminada)
+8484|Miller (licencia de marca)|CCU|proveedor|distribución exclusiva de cerveza Miller en Chile
+8346|Toys "R" Us|RIPLEY|proveedor|licencia de la cadena de jugueterías (tienda en Ripley Costanera Center)
+8330|SALFACORP|Minera Centinela|proveedor|contrato EPC de la concentradora Centinela
+8242|SALFACORP|Minera Centinela|proveedor|contrato EPC de la concentradora Centinela
+7940|SMU|Ahorra Food Depot|controlador|compra de la cadena de hard discount
+7954|SMU|Ahorra Food Depot|controlador|compra de la cadena de hard discount
+7533|SMU|Ahorra Food Depot|controlador|compra de la cadena de hard discount
+6818|SMU|Ahorra Food Depot|controlador|compra de la cadena de hard discount
+3258|SMU|Alvi|controlador|cadena mayorista de SMU
+7403|AB InBev|CCU|competidor|cerveza
+4222|AB InBev|CCU|competidor|cerveza (acuerdos exclusivos con locales)
+7422|Atlas Renewable Energy|COLBUN|proveedor|almacenamiento de energía (Estepa Solar)
+7238|Atlas Renewable Energy|COLBUN|proveedor|almacenamiento de energía (Estepa Solar)
+7256|Atlas Renewable Energy|COLBUN|proveedor|almacenamiento de energía (Estepa Solar)
+6730|Google Cloud|BCI|proveedor|agente de IA para atención al cliente (Lider Bci)
+5941|Arena Santiago|BSANTANDER|proveedor|derechos de nombre del recinto (Santander Arena)
+5951|Arena Santiago|BSANTANDER|proveedor|derechos de nombre del recinto (Santander Arena)
+5959|Arena Santiago|BSANTANDER|proveedor|derechos de nombre del recinto (Santander Arena)
+5503|Visa|BSANTANDER|proveedor|beneficios de viaje para clientes (Visa Destinations)
+4320|ICO|BSANTANDER|proveedor|financiamiento de hasta US$150 millones para empresas con interés español
+3364|ITAUCL|Klap|controlador|compra del 100 % de la empresa de medios de pago
+3219|ITAUCL|Klap|controlador|compra de la empresa de medios de pago
+3225|ITAUCL|Klap|controlador|compra de la empresa de medios de pago
+5402|ITAUCL|Klap|controlador|compra aprobada por la FNE con medidas de mitigación
+5153|Despegar|CHILE|proveedor|gestión de los productos turísticos del banco
+5144|Despegar|CHILE|proveedor|gestión de los productos turísticos del banco
+4773|JetSMART|BCI|proveedor|beneficios de viaje para clientes (MACH y Lider Bci)
+4719|JetSMART|BCI|proveedor|beneficios de viaje para clientes
+3415|JetSMART|BCI|proveedor|beneficios de viaje para clientes (MACH)
+4052|Blue Express (Copec)|SMU|proveedor|lockers para retiro de compras en línea
+4066|Blue Express (Copec)|SMU|proveedor|lockers para retiro de compras en línea
+3384|ENELCHILE|Enel Distribución|controlador|filial de distribución eléctrica
+3058|Colibrí IT|AGUAS-A|proveedor|modernización de la operación en terreno (licitación internacional)
+2995|RIPLEY|Tricot|competidor|retail financiero
+2948|QUINENCO|SAAM|controlador|66 % de la propiedad
+5283|CAP|Aceros AZA|alianza|venta y asociación para reactivar Huachipato con acero verde
+5277|CAP|Aceros AZA|alianza|venta y asociación para reactivar Huachipato con acero verde
+6754|SALFACORP|Grupo Angelini|alianza|residencias para adultos mayores
+4340|SALFACORP|Ameris|alianza|fondo para invertir en multifamily
+5343|CHILE|Linze (Penta)|alianza|financiamiento de autos usados
+8185|CHILE|PriceSmart|alianza|beneficios para clientes en el club de compras
+6457|CHILE|LALIGA|alianza|experiencias y beneficios del fútbol español

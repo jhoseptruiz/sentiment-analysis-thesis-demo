@@ -1,0 +1,113 @@
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:  26%|██▋       | 53/201 [00:00<00:00, 513.52it/s]Loading weights:  52%|█████▏    | 105/201 [00:00<00:00, 405.72it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 749.77it/s]
+Titulares: 200
+Clases humanas: {'no_relevante': 119, 'negativo': 13, 'neutro': 22, 'positivo': 46}
+No relevantes con sentimiento distinto de 0: 32 (se cuentan como no relevantes)
+
+| Comparación | Macro-F1 4 clases (IC 95%) | Exactitud | Kappa | F1 relevancia | Macro-F1 sentimiento |
+|---|---|---|---|---|---|
+| Etiquetas de Claude | 0.643 (0.58–0.70) | 0.560 | 0.405 | 0.705 | 0.759 |
+| A. BETO-tuits | 0.303 (0.23–0.37) | 0.255 | 0.139 | 0.577 | 0.664 |
+| C. TF-IDF + reg. logística | 0.406 (0.32–0.49) | 0.430 | 0.239 | 0.670 | 0.456 |
+| F. BETO afinado | 0.450 (0.36–0.52) | 0.420 | 0.247 | 0.667 | 0.542 |
+
+Matriz BETO afinado (filas = humano, columnas = modelo; orden ['no_relevante', 'negativo', 'neutro', 'positivo'] )
+[[42  3 71  3]
+ [ 1  7  5  0]
+ [ 1  2 15  4]
+ [ 0  2 24 20]]
+
+Matriz Claude vs humano
+[[55  0 64  0]
+ [ 1 11  1  0]
+ [ 1  0 21  0]
+ [ 0  0 21 25]]
+
+Desacuerdos Claude vs humano (humano → Claude):
+    102     positivo → neutro       Santander Chile declara su optimismo por reforma al mercado de capitales “tan largamente espera
+    107 no_relevante → neutro       Corte Suprema ordena a Banco Santander restituir más de $89 millones por cheques pagados a terc
+    116 no_relevante → neutro       Corte confirma millonaria devolución que deberá hacer Banco Santander a cliente víctima de frau
+    127 no_relevante → neutro       Kast recibe en La Moneda a la presidenta del Banco Santander, Ana Botín
+    128 no_relevante → neutro       Kast recibe a Ana Botín: inversión y futuro de Santander
+    271       neutro → no_relevante Asunto de familia | Armin y Alejandro Kunstmann: La sucesión familiar, el pacto con CCU y los p
+    533     positivo → neutro       El nuevo megaproyecto de Cencosud en Chile: 28 millones de dólares y a menos de dos horas de Sa
+    538     positivo → neutro       Cencosud figuraría entre los interesados en adquirir supermercados Toledo en Argentina
+    546 no_relevante → neutro       Cencosud deberá pagar $21,5 millones por electrocutar a niño en La Serena
+    554 no_relevante → neutro       El Mundial se jugó también en el punto de venta: más de 10 marcas apostaron por Retail Media ju
+    565 no_relevante → neutro       Easy de Cencosud renueva la fachada del histórico Mercado Central
+    567     positivo → neutro       Como Tiendas D1 y Ara: Cencosud, dueño de Jumbo, sacude la competencia con nuevo supermercado d
+    571     positivo → neutro       Cencosud acelera la expansión de Don Salva en Chile: abre su tienda 12 y apunta a 40
+    577 no_relevante → neutro       Cencosud inaugura su primer Santa Isabel en la comuna de Lautaro, que se transforma en la sucur
+    582 no_relevante → neutro       Cencosud inaugura nuevo supermercado Santa Isabel en el sur de Chile: tiene 1.000 m² y 9 cajas 
+    752     positivo → neutro       Gerente general de Banco de Chile prevé un positivo 2027: “Todo lo que se ha hecho está cambian
+    754 no_relevante → neutro       Gerente general del Banco de Chile y la formación universitaria: “Las empresas necesitamos otro
+    755 no_relevante → neutro       Corte Suprema: Falabella, Bicecorp, Consorcio y Banco de Chile rechazan ofensiva de Conadecus p
+    785     positivo → neutro       PriceSmart y Banco de Chile anunciaron una alianza de cara al inicio de las operaciones en el p
+    921     positivo → neutro       CMPC vende negocio de corrugados a Smurfit Westrock por US$420 millones
+    942 no_relevante → neutro       Sorprenden a dos sujetos robando madera desde predio de CMPC en Ercilla: quedaron detenidos
+    983     negativo → no_relevante CMPC advierte sobre riesgos para la temporada por incendios forestales y hace un llamado a refo
+    984     positivo → neutro       CMPC vende toda su operación forestal en Argentina por US$ 170 millones
+    988     positivo → neutro       Empresas CMPC S A : CMPC concreta venta de su operación forestal en Argentina por US$170 millon
+    989     positivo → neutro       Grupo Faro Verde adquiere activos forestales de CMPC en Corrientes y Misiones
+    992     positivo → neutro       Faro Verde adquiere las empresas forestales de CMPC en Argentina
+    995     positivo → neutro       CMPC continúa haciendo caja: vende su única operación forestal en Argentina a Grupo Faro Verde 
+   1223 no_relevante → neutro       Copec fortalece la productividad de la minería con una propuesta integral de combustibles y lub
+   1224 no_relevante → neutro       Walmart Chile y Copec inauguran primera hidrolinera para camiones de alto tonelaje
+   1240 no_relevante → neutro       Copec Voltex amplía su infraestructura ante el crecimiento de la electromovilidad en Chile
+   1247 no_relevante → neutro       Ñuble: Copec compensa por desperfecto en estación de autoservicio de Chillán
+   1266 no_relevante → neutro       UCSC fortalece vínculo con Arauco, Corfo, Empresas Copec y Arauco Bioforest en torno al proyect
+   1275 no_relevante → neutro       "Me gusta pasar al Pronto a comer, pero con esto me voy para otro lado": Usuarios critican cobr
+   1289 no_relevante → neutro       CEO de Empresas Copec: "Si uno quiere impulsar el progreso del país, se requiere el rol de las 
+   1303 no_relevante → neutro       Leonardo Ljubetic aborda los desafíos de Copec y el emprendimiento en conversación con Carmen I
+   1307 no_relevante → neutro       Stem se asocia con Copec Flux para almacenamiento de energía en América Latina
+   1316     positivo → neutro       Chile's Copec to sell forestry assets to PSP-backed buyer for $470 million
+   1319 no_relevante → neutro       Pidió bencina y le cargaron diésel: Copec deberá indemnizar a conductor tras juicio
+   1370     positivo → neutro       Enel Chile: BESS Las Salinas se prepara a ser el primer sistema de almacenamiento con tecnologí
+   1594 no_relevante → neutro       Falabella dice adiós a los CMR Puntos: así funcionarán los nuevos Fpuntos que prometen más bene
+   1595 no_relevante → neutro       La ruta en ascenso de Tomás Platovsky en Falabella
+   1603 no_relevante → neutro       ANDA Advertising Awards 2026: Falabella obtiene el Oro
+   1606 no_relevante → neutro       Francisco Irarrázaval y su último día en Falabella: "Me voy con una sensación de misión cumplid
+   1607 no_relevante → neutro       La estrategia de Falabella con la llegada de los Fpuntos
+   1610 no_relevante → neutro       Open Plaza Rancagua podría ser "potenciado" tras millonaria reorganización de Falabella
+   1613     positivo → neutro       Falabella y Mallplaza proyectan nuevo mall en San Isidro, Lima
+   1627     positivo → neutro       Falabella y Mallplaza proyectan nuevo centro comercial en San Isidro
+   1635 no_relevante → neutro       Banco Falabella elige a ingeniero chileno como su nuevo gerente general en Colombia
+   1639 no_relevante → neutro       Banco Falabella renueva su directorio con la llegada de tres nuevos integrantes
+   1640 no_relevante → neutro       Renunció directora de Banco Falabella
+   1650 no_relevante → neutro       Falabella busca ampliar la conectividad regional con nueva modalidad de Starlink: ¿Cómo funcion
+   1651     positivo → neutro       Fernando De Peña, presidente de Falabella: “Estamos en un momento óptimo para crecer”
+   1653 no_relevante → neutro       Banco Falabella eleva remuneración de presidente de Comité de Auditoría
+   1656 no_relevante → neutro       Banco Falabella Colombia designa a Ignacio Bravo como gerente general
+   1686 no_relevante → neutro       Kodak regresa al mercado chileno de la mano de Mr. Click y con Falabella como socio comercial
+   1695 no_relevante → neutro       Kodak regresa a Chile de la mano de Mr. Click y anuncia alianza con Falabella para su lanzamien
+   1937 no_relevante → neutro       Un repaso a las rutas internacionales que LATAM Airlines lanzó este año
+   1938 no_relevante → neutro       LATAM Airlines Colombia incrementa sus vuelos entre Bogotá y Caracas
+   1939     positivo → neutro       LATAM prepara fuerte expansión de flota: superará 410 aviones este año
+   1941 no_relevante → neutro       LATAM Airlines Colombia eleva a siete sus frecuencias semanales entre Bogotá y Caracas
+   1944 no_relevante → neutro       Los Premios de Negocio BRAVO reconocen a los CEO de LATAM Airlines y Atlas, así como a Rappi y 
+   1947 no_relevante → neutro       LATAM Airlines es la mejor aerolínea en Sudamérica 2026, según los “World Airline Awards”
+   1949 no_relevante → neutro       LATAM es reconocida como la mejor aerolínea de Sudamérica en 2026
+   1950 no_relevante → neutro       LATAM, JetSMART, Copa, Azul y Caribbean Airlines, los ganadores latinoamericanos en los “Oscars
+   1952     positivo → neutro       LATAM Airlines transportó casi 60 millones de pasajeros entre enero y agosto
+   1964 no_relevante → neutro       ¿Qué significa que LATAM Airlines quiera volar dentro de Venezuela?
+   1965     negativo → neutro       CEO de Latam advierte que los tiquetes aéreos están subiendo debido al alza de los precios de c
+   1974 no_relevante → neutro       Tras años suspendida: Latam retomará vuelos directos entre Santiago y Caracas desde enero 2027
+   1978 no_relevante → neutro       Latam Airlines reanudará vuelos directos entre Santiago y Caracas desde enero de 2027
+   1981 no_relevante → neutro       LATAM Airlines Group conectará a Chile con Venezuela a partir del 3 de enero de 2027, según med
+   1986 no_relevante → neutro       La reinvención de LATAM Airlines de la mano de McKinsey & Company
+   1987 no_relevante → neutro       Prepara LATAM Airlines Brasil llegada de su primer Embraer E195-E2
+   1989 no_relevante → neutro       LATAM suma cinco reconocimientos internacionales por su propuesta de viaje en Sudamérica
+   1991 no_relevante → neutro       LATAM Airlines amplía su flota con este nuevo modelo de avión
+   2006 no_relevante → neutro       Delta Air Lines y LATAM Airlines: cuatro años de joint venture y notable crecimiento
+   2021 no_relevante → neutro       LATAM: Europa-Sudamérica sube 10% por la guerra de Irán
+   2035 no_relevante → neutro       Latam ve espacio para traer más aviones a Colombia y pide mejorar el uso de los slots
+   2036 no_relevante → neutro       LATAM Airlines y Delta Air Lines: exitoso joint-venture entre Argentina y Estados Unidos
+   2038 no_relevante → neutro       LATAM identifica dos grandes retos para la aviación en Colombia: infraestructura y costos opera
+   2045 no_relevante → neutro       Con suites privadas: LATAM reveló cómo serán por dentro sus nuevos Airbus A321XLR
+   2051 no_relevante → neutro       Suites privadas y entretenimiento 4K: así es la nueva cabina del A321XLR de Latam
+   2287 no_relevante → neutro       Familia Ponce Pinochet diversifica sus inversiones fuera de SQM y prepara una cartera de hasta 
+   2297 no_relevante → neutro       SQM Group: nueva identidad corporativa para liderar minerales esenciales
+   2300 no_relevante → neutro       Nace SQM Group: una sola identidad para proyectar el liderazgo chileno en minerales esenciales 
+   2307 no_relevante → neutro       Coeva de Antofagasta aprueba dos proyectos solares por casi US$ 700 millones de Grenergy y SQM
+   2308 no_relevante → neutro       Comisión de Evaluación de Antofagasta aprueba dos parques solares con baterías por US$ 688 mill
+   2316 no_relevante → neutro       SQM Yodo: “Podríamos caer en la trampa de hablar mucho del cobre y olvidarnos de la minería no 
+   2333     positivo → neutro       Chilena SQM prevé que demanda global de litio crezca 15-20% en 2027
